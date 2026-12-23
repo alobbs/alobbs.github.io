@@ -1,5 +1,5 @@
 baseURL = "https://alobbs.com/"
-languageCode = "en-us"
+locale = "en-us"
 title = "alobbs.com"
 theme = "github-style"
 pygmentsCodeFences = true
